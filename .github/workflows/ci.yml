@@ -125,6 +125,6 @@ jobs:
     if: ${{ !cancelled() && needs.passed.result == 'success' }}
     uses: Sustenaut/pubrel/.github/workflows/release.yml@34153ad1eed951e1e1786dcbc27619959fa73433 # v0.9.1
     with: { pubrel-version: v0.9.1 }
-    secrets: { RELEASE_APP_ID: '${{ secrets.RELEASE_APP_ID }}', RELEASE_APP_KEY: '${{ secrets.RELEASE_APP_KEY }}' }
+    secrets: { RELEASE_APP_CLIENT_ID: '${{ secrets.RELEASE_APP_CLIENT_ID || vars.RELEASE_APP_CLIENT_ID }}', RELEASE_APP_KEY: '${{ secrets.RELEASE_APP_KEY }}' }
     permissions:
       contents: write
