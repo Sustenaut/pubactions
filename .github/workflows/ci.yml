@@ -123,8 +123,8 @@ jobs:
   release:
     needs: passed
     if: ${{ !cancelled() && needs.passed.result == 'success' }}
-    uses: Sustenaut/pubrel/.github/workflows/release.yml@85341151758a4646133ee69a9b862831a3ae0088 # v0.10.0
-    with: { pubrel-version: v0.10.0 }
+    uses: Sustenaut/pubrel/.github/workflows/release.yml@548fafd4561f6148b52e0b40b078c22eae11cf2f # v0.10.2
+    with: { pubrel-version: v0.10.2 }
     secrets: { RELEASE_APP_CLIENT_ID: '${{ secrets.RELEASE_APP_CLIENT_ID || vars.RELEASE_APP_CLIENT_ID }}', RELEASE_APP_KEY: '${{ secrets.RELEASE_APP_KEY }}' }
     permissions:
       contents: write
