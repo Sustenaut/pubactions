@@ -12,5 +12,11 @@
     "pyproject.toml"
   ],
   "install": "uses: Sustenaut/pubactions/actions/<name>@<the commit {tag} names> # {tag}",
-  "key": "pub:sha2-256:kczd4rax7izehhdjx24fuqlrmmzobo57zks5zqq32kc2mlyovdyq"
+  "key": "pub:sha2-256:kczd4rax7izehhdjx24fuqlrmmzobo57zks5zqq32kc2mlyovdyq",
+  "keys": {
+    "schryer": [
+      "pub:sha2-256:kczd4rax7izehhdjx24fuqlrmmzobo57zks5zqq32kc2mlyovdyq",
+      "pub:sha2-384:kterwae3byhbwzhaft253czsoh5brinv5dn5rybxenjeemv45a667oyy5xkkd6dnldcxeci7us4mi"
+    ]
+  }
 }
