@@ -8,3 +8,6 @@ __pycache__/
 /coverage/
 # A corpus's working store and secret key; objects/ is its durable form.
 /corpus/.publet/
+
+# Python's coverage, run by hand.
+.coverage
