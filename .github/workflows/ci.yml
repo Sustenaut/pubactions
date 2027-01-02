@@ -126,5 +126,8 @@ jobs:
     uses: Sustenaut/pubrel/.github/workflows/release.yml@b7f64fc24c1166784da03a035355ca91f12c64f7 # v0.11.4
     with: { pubrel-version: v0.11.4 }
     secrets: { RELEASE_APP_CLIENT_ID: '${{ secrets.RELEASE_APP_CLIENT_ID || vars.RELEASE_APP_CLIENT_ID }}', RELEASE_APP_KEY: '${{ secrets.RELEASE_APP_KEY }}' }
+    # id-token: for pubrel 0.13.0, whose job on main asks for it: GitHub starts nothing
+    # where a caller does not allow it.
     permissions:
       contents: write
+      id-token: write
